@@ -80,7 +80,7 @@ const GoogleAnalytics = () => {
       window.gtag("config", MEASUREMENT_ID, {
         send_page_view: false,
       });
-
+      
       const script = document.createElement("script");
 
       script.async = true;

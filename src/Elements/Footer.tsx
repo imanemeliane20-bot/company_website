@@ -211,7 +211,7 @@ const Footer = () => {
           <button
             type="button"
             onClick={openCookieSettings}
-            className="font-body text-xs text-white/50 transition-colors hover:text-accent"
+            className="font-body cursor-pointer text-xs text-white/50 transition-colors hover:text-accent"
           >
             Cookie Settings
           </button>
