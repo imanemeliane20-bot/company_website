@@ -1,4 +1,4 @@
-import {  Mail, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import {
@@ -11,6 +11,12 @@ import {
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
+  const openCookieSettings = () => {
+    window.dispatchEvent(
+      new Event("approach-open-cookie-settings")
+    );
+  };
+
   const navigationLinks = [
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
@@ -20,27 +26,27 @@ const Footer = () => {
     { name: "Contact", path: "/contact" },
     { name: "Process", path: "/process" },
   ];
- const legal=[
-{
-  name:'Privacy Policy',
-  link:'/privacy-policy',
-},
-{
-  name:'Terms & Conditions',
-  link:'/terms-&-conditions',
-},
-{
-  name:'Legal Notice',
-  link:'/legal-notice',
-},
-{
-  name:'Refund Policy',
-  link:'/refund-policy',
-},{
-  name:'Cancellation Policy',
-  link:'/cancellation-policy',
-}
- ]
+  const legal = [
+    {
+      name: 'Privacy Policy',
+      link: '/privacy-policy',
+    },
+    {
+      name: 'Terms & Conditions',
+      link: '/terms-&-conditions',
+    },
+    {
+      name: 'Legal Notice',
+      link: '/legal-notice',
+    },
+    {
+      name: 'Refund Policy',
+      link: '/refund-policy',
+    }, {
+      name: 'Cancellation Policy',
+      link: '/cancellation-policy',
+    }
+  ]
   const services = [
     "Website Design",
     "Web Development",
@@ -53,26 +59,26 @@ const Footer = () => {
       name: "Instagram",
       href: "https://www.instagram.com/",
       icon: FaInstagram,
-      classIcon:"text-[#e02f82]",
+      classIcon: "text-[#e02f82]",
     },
     {
       name: "Facebook",
       href: "https://www.facebook.com/",
       icon: FaFacebookF,
-      classIcon:"text-white rounded-full p-1 bg-[#323addfb]",
-        },
+      classIcon: "text-white rounded-full p-1 bg-[#323addfb]",
+    },
     {
       name: "LinkedIn",
       href: "https://www.linkedin.com/",
       icon: FaLinkedinIn,
-      classIcon:"text-white p-1 bg-[#4b5bd6fb]",
+      classIcon: "text-white p-1 bg-[#4b5bd6fb]",
 
     },
     {
       name: "X",
       href: "https://x.com/",
       icon: FaXTwitter,
-      classIcon:"text-white p-1 bg-dark",
+      classIcon: "text-white p-1 bg-dark",
 
     },
   ];
@@ -82,7 +88,7 @@ const Footer = () => {
 
       {/* Background effects */}
       <div className="pointer-events-none absolute -left-40 top-0 h-96 w-96 rounded-full bg-accent/10 blur-[130px]" />
-      <div className="pointer-events-none absolute -bottom-40 right-0 h-96 w-96 rounded-full bg-[#4C154C]/30 blur-[130px]" />
+      <div className="pointer-events-none absolute -bottom-40 right-0 h-96 w-96 rounded-full bg-accent/30 blur-[130px]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 pt-20 md:px-12 lg:px-16">
 
@@ -125,7 +131,7 @@ const Footer = () => {
                     className="group inline-flex items-center cursor-pointer gap-2 font-body text-sm text-white/50 transition-colors hover:text-white"
                   >
                     {link.name}
-                   
+
                   </Link>
                 </li>
               ))}
@@ -149,25 +155,25 @@ const Footer = () => {
               ))}
             </ul>
           </div>
-            {/* Legal links */}
+          {/* Legal links */}
           <div>
-             <h3 className="mb-4 font-Nunito text-lg font-semibold">
+            <h3 className="mb-4 font-Nunito text-lg font-semibold">
               Legal
             </h3>
             <ul className="space-y-1">
-               {legal.map((leg)=>(
+              {legal.map((leg) => (
                 <li key={leg.name}>
-                   <Link
-              to={leg.link}
-              className="block items-center cursor-pointer gap-5 font-body text-sm text-white/50 transition-colors hover:text-white"
-            >
-              {leg.name}
-            </Link>
+                  <Link
+                    to={leg.link}
+                    className="block items-center cursor-pointer gap-5 font-body text-sm text-white/50 transition-colors hover:text-white"
+                  >
+                    {leg.name}
+                  </Link>
                 </li>
-           
-           )) }
+
+              ))}
             </ul>
-          
+
           </div>
 
           {/* Contact */}
@@ -201,6 +207,14 @@ const Footer = () => {
           <p className="font-body text-xs text-white/80">
             © {currentYear} Approach. All rights reserved.
           </p>
+
+          <button
+            type="button"
+            onClick={openCookieSettings}
+            className="font-body text-xs text-white/50 transition-colors hover:text-accent"
+          >
+            Cookie Settings
+          </button>
 
           {/* Social links */}
           <div className="flex items-center gap-3">

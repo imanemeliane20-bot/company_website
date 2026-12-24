@@ -14,6 +14,8 @@ import Terms from './Terms-Conditions/Terms'
 import LegalNotice from './Legal-notice/LegalNotice'
 import RefundPolicy from './RefundPolicy/RefundPolicy'
 import CancellationPolicy from './CancellationPolicy/CancellationPolicy'
+import CookieConsent from './Elements/CookieConsent'
+import GoogleAnalytics from './Elements/GoogleAnalytics'
 
 
 
@@ -21,6 +23,7 @@ const App = () => {
   return (
     <>
     <Navbar />
+    <GoogleAnalytics />
     <Routes>      
       <Route path='/' element={<Home />} />
       <Route path='/services' element={<Services />} />
@@ -44,6 +47,7 @@ const App = () => {
       <Route path='*' element={<Home />} />
     </Routes>
       <Footer />
+      <CookieConsent />
     </>
   )
 }
