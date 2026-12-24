@@ -5,11 +5,12 @@ import { useLocation } from "react-router-dom";
 const STORAGE_KEY = "approach-cookie-consent";
 const CONSENT_EVENT = "approach-consent-updated";
 
+// Replace this with your actual Google Analytics Measurement ID.
 const MEASUREMENT_ID = "G-0Y6HZP9GPK";
 
 declare global {
   interface Window {
-    dataLayer: unknown[];
+    dataLayer: unknown[]; 
     gtag: (...args: unknown[]) => void;
   }
 }
@@ -18,7 +19,7 @@ const GoogleAnalytics = () => {
   const location = useLocation();
   const [analyticsEnabled, setAnalyticsEnabled] = useState(false);
 
-  // Read the visitor's previously saved consent.
+  // Read saved consent and listen for changes.
   useEffect(() => {
     const readConsent = () => {
       const savedConsent = localStorage.getItem(STORAGE_KEY);
@@ -38,7 +39,6 @@ const GoogleAnalytics = () => {
 
     readConsent();
 
-    // Listen for consent changes from CookieConsent.tsx.
     const handleConsentUpdate = (event: Event) => {
       const customEvent = event as CustomEvent<{
         analytics: boolean;
@@ -52,14 +52,11 @@ const GoogleAnalytics = () => {
     window.addEventListener(CONSENT_EVENT, handleConsentUpdate);
 
     return () => {
-      window.removeEventListener(
-        CONSENT_EVENT,
-        handleConsentUpdate
-      );
+      window.removeEventListener(CONSENT_EVENT, handleConsentUpdate);
     };
   }, []);
 
-  // Load Google Analytics only after analytics consent.
+  // Initialize Google Analytics only after consent.
   useEffect(() => {
     if (!analyticsEnabled) {
       if (typeof window.gtag === "function") {
@@ -71,13 +68,12 @@ const GoogleAnalytics = () => {
       return;
     }
 
-    // Prevent duplicate initialization.
     if (typeof window.gtag !== "function") {
       window.dataLayer = window.dataLayer || [];
 
-      window.gtag = (...args: unknown[]) => {
-        window.dataLayer.push(args);
-      };
+        window.gtag = function () {
+        window.dataLayer.push(arguments);
+        };
 
       window.gtag("js", new Date());
 
@@ -85,18 +81,12 @@ const GoogleAnalytics = () => {
         send_page_view: false,
       });
 
-      const existingScript = document.querySelector(
-        `script[src*="googletagmanager.com/gtag/js?id=${MEASUREMENT_ID}"]`
-      );
+      const script = document.createElement("script");
 
-      if (!existingScript) {
-        const script = document.createElement("script");
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${MEASUREMENT_ID}`;
 
-        script.async = true;
-        script.src = `https://www.googletagmanager.com/gtag/js?id=${MEASUREMENT_ID}`;
-
-        document.head.appendChild(script);
-      }
+      document.head.appendChild(script);
     } else {
       window.gtag("consent", "update", {
         analytics_storage: "granted",
@@ -104,7 +94,7 @@ const GoogleAnalytics = () => {
     }
   }, [analyticsEnabled]);
 
-  // Track React Router page navigation.
+  // Track React Router navigation.
   useEffect(() => {
     if (!analyticsEnabled || typeof window.gtag !== "function") {
       return;

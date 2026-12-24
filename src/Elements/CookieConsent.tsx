@@ -116,7 +116,6 @@ const CookieConsent = () => {
    <div className="fixed bottom-4 left-4 z-100 w-[calc(110%)] max-w-110 sm:bottom-6 sm:left-6">
       <div
         role="dialog"
-        aria-modal="true"
         aria-labelledby="cookie-title"
       className="relative w-full overflow-y-auto rounded-3xl border border-dark/10 bg-white p-6 text-dark shadow-2xl sm:p-5"
       >
