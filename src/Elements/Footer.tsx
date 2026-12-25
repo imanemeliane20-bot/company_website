@@ -22,7 +22,7 @@ const Footer = () => {
     { name: "About", path: "/about" },
     { name: "Services", path: "/services" },
     { name: "Our Work", path: "/work" },
-    { name: "Blogs", path: "/blog" },
+    { name: "Blogs", path: "/blogs" },
     { name: "Contact", path: "/contact" },
     { name: "Process", path: "/process" },
   ];
@@ -71,7 +71,7 @@ const Footer = () => {
       name: "LinkedIn",
       href: "https://www.linkedin.com/",
       icon: FaLinkedinIn,
-      classIcon: "text-white p-1 bg-[#4b5bd6fb]",
+      classIcon: "text-white p-1 bg-[#4353cffb]",
 
     },
     {
@@ -82,7 +82,7 @@ const Footer = () => {
 
     },
   ];
-
+ 
   return (
     <footer className="relative overflow-hidden bg-dark text-white">
 
@@ -189,7 +189,7 @@ const Footer = () => {
 
             <Link
               to="/contact"
-              className="group mt-6 inline-flex items-center gap-3 rounded-lg bg-accent px-5 py-3 font-Nunito text-sm font-semibold text-white transition-all duration-300 hover:bg-accent/80 hover:shadow-lg hover:shadow-[#6138dd]/20"
+              className="group mt-6 inline-flex items-center gap-3 rounded-lg bg-accent px-5 py-3 font-Nunito text-sm font-semibold text-white transition-all duration-300 hover:bg-accent/80 hover:shadow-lg hover:shadow-accent/20"
             >
               Start a Project
             </Link>

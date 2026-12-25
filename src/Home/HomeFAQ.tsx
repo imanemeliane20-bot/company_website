@@ -248,7 +248,7 @@ const HomeFAQ = () => {
           setActiveCategory(category);
           setOpenQuestion(null);
         }}
-        className={`rounded-lg px-4 py-3 font-Nunito text-sm font-semibold transition-all duration-300 md:text-base ${
+        className={`rounded-lg cursor-pointer px-4 py-3 font-Nunito text-sm font-semibold transition-all duration-300 md:text-base ${
           activeCategory === category
             ? "bg-accent text-white shadow-md shadow-accent/20"
             : "text-dark/60 hover:bg-white/5 hover:text-accent"

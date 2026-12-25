@@ -181,8 +181,7 @@ const Navbar = () => {
           to="/contact"
           className="flex items-center gap-3 rounded-full bg-dark px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-accent"
         >
-          Let's talk
-          <ArrowRight size={17} />
+          SignIn
         </NavLink>
       </div>
 

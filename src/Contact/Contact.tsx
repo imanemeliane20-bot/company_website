@@ -7,6 +7,7 @@ import {
   SiFacebook,
   SiX,
 } from "react-icons/si";
+import { FaLinkedinIn } from "react-icons/fa6";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -151,7 +152,15 @@ ${formData.message}
                     >
                       <SiFacebook size={19} color="#0866FF" />
                     </a>
-
+                     <a
+                      href="https://www.linkedin.com/"
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="X"
+                      className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#4353cffb]/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#4353cffb]/30 hover:bg-[#4353cffb]/10"
+                    >
+                      <FaLinkedinIn size={23} className="text-white p-1 bg-[#4353cffb]" />
+                    </a>
                     {/* X */}
                     <a
                       href="https://x.com/"
@@ -295,7 +304,7 @@ ${formData.message}
                 <div>
                   <label
                     htmlFor="message"
-                    className="mb-2 block font-body text-xs font-bold text-accent"
+                    className="mb-2 block font-body text-xs font-bold text-dark"
                   >
                     Tell us about your project
                     <span className="ml-1 text-[#e02222]">*</span>

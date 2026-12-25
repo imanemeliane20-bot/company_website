@@ -75,11 +75,10 @@ const Services = () => {
           {services.map((service) => (
             <article
               key={service.number}
-              className={`group relative flex flex-col overflow-hidden rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
-                service.featured
+              className={`group relative flex flex-col overflow-hidden rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${service.featured
                   ? "border-[#e4e2f8] bg-accent text-white"
                   : "border-[#e9eaf0] bg-[#fafafd] text-dark hover:border-accent/30"
-              }`}
+                }`}
             >
               {/* Service information */}
               <div className="mt-2">
@@ -88,11 +87,10 @@ const Services = () => {
                 </h3>
 
                 <p
-                  className={`mt-3 min-h-24 font-Nunito text-xs leading-6 sm:text-sm ${
-                    service.featured
+                  className={`mt-3 min-h-24 font-Nunito text-xs leading-6 sm:text-sm ${service.featured
                       ? "text-white/70"
                       : "text-secondary"
-                  }`}
+                    }`}
                 >
                   {service.description}
                 </p>
@@ -100,11 +98,10 @@ const Services = () => {
 
               {/* Service image */}
               <div
-                className={`relative mt-5 h-48 overflow-hidden rounded-xl ${
-                  service.featured
+                className={`relative mt-5 h-48 overflow-hidden rounded-xl ${service.featured
                     ? "bg-accent"
                     : "bg-[#f0eef7]"
-                }`}
+                  }`}
               >
                 <img
                   src={service.image}
@@ -118,7 +115,7 @@ const Services = () => {
         </div>
 
         {/* Bottom CTA */}
-        <div className="mt-8 flex flex-col justify-between gap-4 rounded-2xl border border-[#e9eaf0] bg-[#fafafd] p-5 sm:flex-row sm:items-center sm:px-7">
+        <div className="mt-8 flex flex-col justify-between gap-1 rounded-2xl border border-[#e9eaf0] bg-[#fafafd] p-5 sm:flex-row sm:items-center sm:px-7">
           <div>
             <h3 className="font-Nunito text-base font-bold text-dark">
               Have a different project in mind?
@@ -129,12 +126,22 @@ const Services = () => {
             </p>
           </div>
 
-          <a
-            href="#contact"
-            className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-accent px-5 py-3 font-Nunito text-xs font-bold text-white transition-all hover:bg-dark"
-          >
-            Discuss your project
-          </a>
+          <div className="space-x-4">
+           
+            <a
+              href="/contact"
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-accent px-5 py-3 font-Nunito text-xs font-bold text-white transition-all hover:bg-accent/90"
+            >
+              Discuss your project
+            </a>
+             <a
+              href="/services"
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-white px-5 py-3 font-Nunito text-xs font-bold text-accent border-dark/80 transition-all hover:text-accent/80 hover:bg-white/80"
+            >
+              See more details
+            </a>
+          </div>
+
         </div>
 
       </div>

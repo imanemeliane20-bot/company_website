@@ -16,12 +16,14 @@ import RefundPolicy from './RefundPolicy/RefundPolicy'
 import CancellationPolicy from './CancellationPolicy/CancellationPolicy'
 import CookieConsent from './Elements/CookieConsent'
 import GoogleAnalytics from './Elements/GoogleAnalytics'
+import ScrollToTop from './Elements/ScrollToTop'
 
 
 
 const App = () => {
   return (
     <>
+    <ScrollToTop />
     <Navbar />
     <GoogleAnalytics />
     <Routes>      

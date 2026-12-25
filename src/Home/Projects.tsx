@@ -69,14 +69,14 @@ const Projects = () => {
               <button
               onClick={()=>scroll("left")}
               aria-label="Scroll projects left"
-              className="flex h-12 w-12 items-center justify-center rounded-full border border-[#e9e9ee] bg-white text-[#101638] transition-all duration-300 hover:border-accent hover:bg-accent hover:text-white"
+              className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-[#e9e9ee] bg-white text-[#101638] transition-all duration-300 hover:border-accent hover:bg-accent hover:text-white"
               >
                 <ChevronLeft size={22} />
               </button>
                 <button
               onClick={()=>scroll("right")}
               aria-label="Scroll projects right"
-              className="flex h-12 w-12 items-center justify-center rounded-full border border-[#e9e9ee] bg-white text-[#101638] transition-all duration-300 hover:border-accent hover:bg-accent hover:text-white"
+              className="flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-[#e9e9ee] bg-white text-[#101638] transition-all duration-300 hover:border-accent hover:bg-accent hover:text-white"
               >
                 <ChevronRight size={22} />
               </button>
