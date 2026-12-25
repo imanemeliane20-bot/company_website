@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/about</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/services</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/work</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/contact</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/blogs</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/process</loc>
+  </url>
+
+</urlset>
