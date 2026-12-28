@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import SEO from "../Elements/SEO";
 
 const RefundPolicy = () => {
   const sections = [
@@ -122,6 +123,12 @@ const RefundPolicy = () => {
 
   return (
     <main className="min-h-screen bg-white px-4 py-12 text-dark sm:px-6 md:py-16">
+
+      <SEO
+  title="Refund Policy"
+  description="Understand the conditions, eligibility and procedures for requesting a refund from Approach."
+  path="/refund-policy"
+/>
       <div className="mx-auto max-w-5xl border border-dark bg-white px-6 py-10 sm:px-10 sm:py-12 lg:px-16 lg:py-16">
 
         {/* Header */}

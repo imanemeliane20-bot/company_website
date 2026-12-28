@@ -1,10 +1,15 @@
 import { Link } from "react-router-dom";
+import SEO from "../Elements/SEO";
 
 
 const About = () => {
   return (
     <main className="overflow-hidden bg-white text-[#101638]">
-
+<SEO
+  title="About Approach"
+  description="Discover the story behind Approach and how we combine creative design and modern web development to build meaningful digital experiences."
+  path="/about"
+/>
      
 {/* ABOUT INTRODUCTION - BACKGROUND IMAGE */}
 <section className="relative isolate flex min-h-100 items-center overflow-hidden bg-accent px-6 py-15 md:px-12 lg:min-h-100 lg:px-16">

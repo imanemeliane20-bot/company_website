@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- Main pages -->
+
   <url>
     <loc>https://companywebsite-brown.vercel.app/</loc>
   </url>
@@ -29,4 +31,37 @@
     <loc>https://companywebsite-brown.vercel.app/process</loc>
   </url>
 
+  <!-- Legal pages -->
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/privacy-policy</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/terms-&amp;-conditions</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/legal-notice</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/refund-policy</loc>
+  </url>
+
+  <url>
+    <loc>https://companywebsite-brown.vercel.app/cancellation-policy</loc>
+  </url>
+
+  <!-- Individual blog articles -->
+ <url>
+    <loc>https://companywebsite-brown.vercel.app/what-makes-a-great-website-design</loc>
+  </url>
+   <url>
+    <loc>https://companywebsite-brown.vercel.app/Why-Every-Business-Needs-a-Website</loc>
+  </url>
+
+   <url>
+    <loc>https://companywebsite-brown.vercel.app/The-Importance-of-Responsive-Web-Design</loc>
+  </url>
 </urlset>

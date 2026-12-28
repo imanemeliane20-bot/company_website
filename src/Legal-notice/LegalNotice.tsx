@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import SEO from "../Elements/SEO";
 
 const legalInformation = [
   {
@@ -52,6 +53,11 @@ const legalInformation = [
 const LegalNotice = () => {
   return (
     <main className="min-h-screen bg-white px-4 py-12 text-dark sm:px-6 md:py-16">
+      <SEO
+  title="Legal Notice"
+  description="Find legal information about Approach, the website publisher and intellectual property."
+  path="/legal-notice"
+/>
       <div className="mx-auto max-w-7xl">
 
         {/* Page heading */}

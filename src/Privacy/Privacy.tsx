@@ -1,3 +1,5 @@
+import SEO from "../Elements/SEO";
+
 const Privacy = () => {
   const sections = [
     {
@@ -133,6 +135,11 @@ const Privacy = () => {
 
   return (
     <main className="min-h-screen bg-white px-4 py-8 text-dark lg:px-16 md:py-6">
+      <SEO
+  title="Privacy Policy"
+  description="Learn how Approach collects, uses, stores and protects your personal information when you visit our website."
+  path="/privacy-policy"
+/>
       <div className="mx-auto max-w-4xl border border-dark bg-white px-6 py-10 sm:px-10 sm:py-12 lg:px-20 lg:py-16">
 
         {/* Header */}

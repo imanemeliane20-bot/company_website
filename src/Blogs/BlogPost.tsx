@@ -19,6 +19,7 @@ import { FaFacebookF, FaLinkedin } from "react-icons/fa";
 import MoreButton from "../Elements/MoreButton";
 import ShareModel from "../Elements/ShareModel";
 import { blogPosts } from "../Data/blogPosts";
+import SEO from "../Elements/SEO";
 
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
@@ -68,6 +69,13 @@ export default function BlogPost() {
   };
   return (
     <section className="min-h-screen bg-white text-dark">
+      <SEO
+  title={article.title}
+  description={article.description}
+  path={`/blogs/${article.slug}`}
+  image={article.image}
+  type="article"
+/>
       <div className="max-w-240 mx-auto px-5 md:px-8 py-10 md:py-16">
 
         {/* Article container */}

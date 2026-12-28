@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import SEO from "../Elements/SEO";
 
 const CancellationPolicy = () => {
   const sections = [
@@ -96,6 +97,11 @@ const CancellationPolicy = () => {
 
   return (
     <main className="min-h-screen bg-white px-4 py-12 text-dark sm:px-6 md:py-16">
+      <SEO
+  title="Cancellation Policy"
+  description="Learn how to request a project cancellation and understand the applicable cancellation conditions."
+  path="/cancellation-policy"
+/>
       <div className="mx-auto max-w-5xl border border-dark bg-white px-6 py-10 sm:px-10 sm:py-12 lg:px-16 lg:py-16">
 
         {/* Header */}

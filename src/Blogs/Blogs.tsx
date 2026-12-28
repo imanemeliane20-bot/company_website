@@ -8,6 +8,7 @@ import {
 import { blogPosts } from "../Data/blogPosts";
 import MoreButton from "../Elements/MoreButton";
 import ShareModel from "../Elements/ShareModel";
+import SEO from "../Elements/SEO";
 
 
 
@@ -31,6 +32,11 @@ export default function Blog() {
 
   return (
     <section className="min-h-screen bg-white text-dark overflow-hidden">
+      <SEO
+  title="Blog & Web Development Insights"
+  description="Explore articles about web design, website development, digital presence and creating effective online experiences."
+  path="/blogs"
+/>
       <div className="max-w-[1600px] mx-auto px-6 lg:px-10 py-10 lg:py-14">
         {/* Category banner */}
         <div className="flex items-center px-6 md:px-8 mb-5">

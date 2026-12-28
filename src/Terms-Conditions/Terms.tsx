@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import SEO from "../Elements/SEO";
 
 const Terms = () => {
   const sections = [
@@ -71,6 +72,11 @@ const Terms = () => {
 
   return (
     <main className="min-h-screen bg-white px-4 py-8 text-dark sm:px-6 md:py-6">
+      <SEO
+  title="Terms & Conditions"
+  description="Read the terms and conditions governing the use of the Approach website and our services."
+  path="/terms-&-conditions"
+/>
       <div className="mx-auto max-w-4xl border border-dark bg-white px-6 py-10 sm:px-10 sm:py-12 lg:px-16 lg:py-16">
 
         {/* Header */}

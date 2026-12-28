@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import SEO from "../Elements/SEO";
 
 const processSteps = [
   {
@@ -67,7 +68,11 @@ const Process = () => {
 
   return (
     <section className="lg:mb-15 overflow-hidden bg-white px-5 py-8 lg:px-20 lg:py-2 ">
-
+<SEO
+  title="Our Website Development Process"
+  description="Discover how Approach takes your website from an initial idea to development, launch and ongoing support."
+  path="/process"
+/>
  <div className="grid gap-8 lg:grid-cols-[1.5fr_0.7fr] lg:items-start">
           <div>
             <span className="font-body text-xs font-bold uppercase tracking-[0.2em] text-accent">

@@ -3,6 +3,7 @@ import { useState } from "react";
 import {
  X,
 } from "lucide-react";
+import SEO from "../Elements/SEO";
 
 
 const projects = [
@@ -79,6 +80,11 @@ const Work = () => {
 
   return (
     <main className="min-h-screen bg-white px-5 pb-24 pt-10 md:px-10 lg:px-16">
+      <SEO
+  title="Our Work & Website Portfolio"
+  description="Explore our website development and design projects, including business websites, creative portfolios and landing pages."
+  path="/work"
+/>
       <div className="mx-auto max-w-7xl">
 
         {/* PAGE HEADER */}

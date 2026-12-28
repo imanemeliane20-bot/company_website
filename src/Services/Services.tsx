@@ -8,6 +8,7 @@ import {
   Check,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import SEO from "../Elements/SEO";
 
 const services = [
   {
@@ -79,7 +80,11 @@ const services = [
 const Services = () => {
   return (
     <main className="overflow-hidden">
-
+      <SEO
+  title="Web Design & Development Services"
+  description="Explore our business websites, portfolio websites, landing pages and website redesign services tailored to your needs."
+  path="/services"
+/>
       {/* HERO */}
       <section className="relative px-6 pb-20 pt-32 md:px-12 lg:px-16 lg:pb-28 lg:pt-40">
 

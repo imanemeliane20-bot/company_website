@@ -8,6 +8,7 @@ import {
   SiX,
 } from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa6";
+import SEO from "../Elements/SEO";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -51,7 +52,11 @@ ${formData.message}
 
   return (
     <main className="overflow-hidden bg-white">
-
+<SEO
+  title="Contact Us"
+  description="Get in touch with Approach to discuss your website project, request a quotation or learn more about our web development services."
+  path="/contact"
+/>
       {/* CONTACT SECTION */}
       <section className="relative px-6 pb-24 pt-2 md:px-12 md:pt-10 lg:px-16">
         <div className="relative mx-auto grid max-w-7xl items-start gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
