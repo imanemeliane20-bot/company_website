@@ -25,6 +25,8 @@ const Footer = () => {
     { name: "Blogs", path: "/blogs" },
     { name: "Contact", path: "/contact" },
     { name: "Process", path: "/process" },
+    { name: "Compare Packages", path: "/compare-packages" },
+
   ];
   const legal = [
     {
