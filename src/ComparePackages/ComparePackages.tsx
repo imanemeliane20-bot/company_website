@@ -244,7 +244,7 @@ const ComparePackages = () => {
                     {group.features.map((feature) => (
                       <tr
                         key={feature.name}
-                        className="transition-colors hover:bg-accent-light"
+                        className="transition-colors hover:bg-dark/2"
                       >
                         <th
                           scope="row"
