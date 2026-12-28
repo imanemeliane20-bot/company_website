@@ -319,25 +319,15 @@ const Pricing = ({
                       />
                     </Link>
 
-                    <button
-                      type="button"
-                      onClick={() =>
-                        setSelectedPackage(
-                          selectedPackage?.slug === plan.slug
-                            ? null
-                            : plan
-                        )
-                      }
-                      aria-expanded={selectedPackage?.slug === plan.slug}
-                      aria-controls="package-details"
-                      className="mx-auto flex items-center gap-2 font-Nunito text-sm font-semibold text-secondary transition-colors hover:text-accent"
+                    <Link
+                      to="/compare-packages"
+                      className="mx-auto cursor-pointer flex items-center justify-center gap-2 font-Nunito text-sm font-semibold text-secondary transition-colors hover:text-accent"
                     >
-                      {selectedPackage?.slug === plan.slug
-                        ? "Hide details"
-                        : "View package details"}
+                      
+                      View package details
 
                       <ArrowUpRight size={15} />
-                    </button>
+                    </Link>
                   </div>
                 </article>
               ))}
