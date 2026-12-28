@@ -419,6 +419,20 @@ const Pricing = ({
                 </p>
               </div>
             )}
+                        {/* Compare Packages */}
+            <div className="mt-7 flex justify-center">
+              <Link
+                to="/compare-packages"
+                className="group inline-flex items-center gap-3 rounded-full border border-dark bg-white px-7 py-4 font-Nunito text-sm font-bold text-dark transition-all duration-300 hover:border-accent hover:text-accent"
+              >
+                Compare all packages
+
+                <ArrowRight
+                  size={18}
+                  className="transition-transform duration-300 group-hover:translate-x-1"
+                />
+              </Link>
+            </div>
           </>
         )}
 
@@ -498,7 +512,7 @@ const Pricing = ({
         )}
 
         {/* Bottom Note */}
-        <div className="mt-10 flex flex-col items-center justify-center gap-3 text-center">
+        <div className="mt-5 flex flex-col items-center justify-center gap-3 text-center">
           <p className="font-Nunito text-sm text-secondary">
             Not sure which option fits your project?
           </p>
