@@ -18,6 +18,7 @@ import CookieConsent from './Elements/CookieConsent'
 import GoogleAnalytics from './Elements/GoogleAnalytics'
 import ScrollToTop from './Elements/ScrollToTop'
 import ComparePackages from './ComparePackages/ComparePackages'
+import NotFound from './NotFound/NotFound'
 
 
 
@@ -47,7 +48,7 @@ const App = () => {
 
 
 
-      <Route path='*' element={<Home />} />
+      <Route path='*' element={<NotFound />} />
     </Routes>
       <Footer />
       <CookieConsent />
